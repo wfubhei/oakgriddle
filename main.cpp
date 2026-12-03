@@ -13,16 +13,6 @@ void count_down() {
     (void)acc;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
@@ -32,15 +22,14 @@ void pick_max() {
 }
 
 extern "C" int clever_quartz();
-extern "C" void placid_beacon();
-extern "C" void placid_marble();
+extern "C" void radiant_ripple();
+extern "C" void gentle_cove();
 
 int main() {
     triangular_number();
     count_down();
-    count_bits();
     pick_max();
-    placid_beacon();
-    placid_marble();
+    radiant_ripple();
+    gentle_cove();
     return clever_quartz();
 }
