@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -22,14 +16,13 @@ void pick_max() {
 }
 
 extern "C" int clever_quartz();
-extern "C" void radiant_ripple();
-extern "C" void gentle_cove();
+extern "C" void gentle_vale();
+extern "C" void lunar_delta();
 
 int main() {
-    triangular_number();
     count_down();
     pick_max();
-    radiant_ripple();
-    gentle_cove();
+    gentle_vale();
+    lunar_delta();
     return clever_quartz();
 }
